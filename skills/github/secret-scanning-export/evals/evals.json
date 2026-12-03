@@ -1,0 +1,23 @@
+{
+  "skill_name": "secret-scanning-export",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Can you export all secret scanning issues for our GHEC enterprise (slug acme-corp) into a spreadsheet? Open and closed, and I need to see which ones were closed as false positive.",
+      "expected_output": "Runs scripts/export.py --enterprise acme-corp (generic pass included), produces an .xlsx with Summary, provider/custom, and generic sheets, reports counts by state and resolution, and states that secret values are excluded.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Same secret scanning spreadsheet but for our on-prem server github.acme.internal (GHES 3.19). Custom pattern #16 has over a million alerts, leave those out.",
+      "expected_output": "Does not page through all alerts. Uses --sample to identify pattern #16's secret_type and confirms it with the user, asks about other custom patterns to keep, then runs with --hostname github.acme.internal --docs-provider-types 3.19 --secret-type <others> --exclude-secret-type <id>, and tells the user that unlisted custom patterns are missing.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "My colleague is stuck on a VDI with no gh or python and needs a list of open secret scanning alerts for the payments org on github.com. What should I send them, or can you just do it?",
+      "expected_output": "If it has access, runs export.py --org payments --state open and delivers the workbook; otherwise gives filled-in commands plus install steps. Never includes secret values.",
+      "files": []
+    }
+  ]
+}
