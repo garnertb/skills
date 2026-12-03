@@ -17,7 +17,7 @@ my-skill/
 ```
 
 In this repository, skills are grouped by purpose under category folders:
-`skills/<category>/<skill-name>/` (`develop`, `github`, `logs`, `web`).
+`skills/<category>/<skill-name>/` (`develop`, `field`, `github`, `logs`, `web`).
 
 ## References
 

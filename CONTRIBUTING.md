@@ -55,12 +55,13 @@ skills/
 
 Skills are grouped into category folders by what they are used for:
 
-| Category  | Purpose                                                 |
-| --------- | ------------------------------------------------------- |
-| `develop` | Writing and reviewing code: scripts, editor config, PRs |
-| `github`  | GitHub platform features (e.g. Dependabot)              |
-| `logs`    | Logging and observability                               |
-| `web`     | Web UI design and accessibility                         |
+| Category  | Purpose                                                  |
+| --------- | -------------------------------------------------------- |
+| `develop` | Writing and reviewing code: scripts, editor config, PRs  |
+| `field`   | Customer-facing field work: briefings, demos, enablement |
+| `github`  | GitHub platform features (e.g. Dependabot)               |
+| `logs`    | Logging and observability                                |
+| `web`     | Web UI design and accessibility                          |
 
 Place a new skill in the best-fitting existing category; add a new category only
 when no existing one fits. Skill names MUST be unique across categories.
